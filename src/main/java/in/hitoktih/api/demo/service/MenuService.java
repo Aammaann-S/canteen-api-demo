@@ -17,8 +17,7 @@ public class MenuService {
     private final Map<Long, MenuItem> menuItems = new HashMap<>();
     private final AtomicLong idCounter = new AtomicLong(1);
 
-    public MenuService() {
-        // Seed a few sample menu items
+    public MenuService() {// Seed a few sample menu items
         addMenuItem(new MenuItem(null, "Poori", "Poori", 40));
         addMenuItem(new MenuItem(null, "Idli", "Rice Idli", 20));
         addMenuItem(new MenuItem(null, "Masala Doosae", "Masala Doosae", 60));
